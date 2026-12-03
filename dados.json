@@ -1,0 +1,10 @@
+{
+  "memorias_exemplo": [
+    {
+      "titulo": "Minha primeira memória geek",
+      "categoria": "Animes e mangás",
+      "descricao": "Um exemplo de lembrança para conhecer o diário.",
+      "data": "2026-12-03"
+    }
+  ]
+}

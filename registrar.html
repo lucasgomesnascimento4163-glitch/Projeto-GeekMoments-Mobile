@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#191622">
+  <title>Registrar memória — GeekMoments</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css?v=10">
+</head>
+<body data-page="registrar">
+  <header class="topbar">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>Geek<span class="accent">Moments</span><small>SEU UNIVERSO, SUAS MEMÓRIAS</small></span>
+    </a>
+    <div class="top-actions"><span id="status" class="status">Verificando conexão...</span></div>
+  </header>
+  <nav class="main-nav" aria-label="Navegação principal">
+    <a href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span>Início</a>
+    <a class="ativo" aria-current="page" href="./registrar.html"><span class="nav-icon" aria-hidden="true">＋</span>Registrar</a>
+    <a href="./diario.html"><span class="nav-icon" aria-hidden="true">▦</span>Meu diário</a>
+    <a href="./colecoes.html"><span class="nav-icon" aria-hidden="true">▤</span>Coleções</a>
+    <a href="./perfil.html"><span class="nav-icon" aria-hidden="true">◉</span>Perfil</a>
+  </nav>
+
+  <main class="container form-container">
+    <section>
+      <p class="eyebrow">UM NOVO CAPÍTULO</p>
+      <h1 id="titulo-formulario">Registrar um momento</h1>
+      <p class="texto-ajuda">Escolha uma foto e conte um pouco sobre essa lembrança.</p>
+      <form id="form-memoria">
+        <label for="foto">Fotografia</label>
+        <input id="foto" name="foto" type="file" accept="image/*" capture="environment">
+        <small>Você pode tirar uma foto com a câmera ou escolher uma imagem da galeria.</small>
+        <img id="preview" class="preview" alt="Prévia da fotografia" hidden>
+
+        <label for="titulo">Título</label>
+        <input id="titulo" name="titulo" type="text" maxlength="80" placeholder="Ex.: Minha primeira convenção" required>
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" name="descricao" rows="4" maxlength="500" placeholder="Conte o que aconteceu..."></textarea>
+
+        <label for="categoria">Categoria</label>
+        <select id="categoria" name="categoria" required>
+          <option value="">Selecione uma categoria</option>
+          <option>Animes e mangás</option>
+          <option>Games</option>
+          <option>Filmes e séries</option>
+          <option>Cosplay</option>
+          <option>Eventos</option>
+          <option>Colecionáveis</option>
+          <option>Outros</option>
+        </select>
+
+        <label for="data">Data do momento</label>
+        <input id="data" name="data" type="date" required>
+
+        <button type="button" id="btn-local" class="botao-secundario">Usar minha localização (opcional)</button>
+        <span id="aviso-local" class="texto-ajuda"></span>
+
+        <div class="acoes-formulario">
+          <button type="submit" class="botao">Salvar memória</button>
+          <a class="botao-secundario link-botao" href="./diario.html">Cancelar</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">GeekMoments <span>·</span> Seu diário de momentos geek</footer>
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+  <script src="./db.js"></script>
+  <script src="./nativos.js"></script>
+  <script src="./sync.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

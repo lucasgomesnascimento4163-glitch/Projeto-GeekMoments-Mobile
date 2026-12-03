@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#191622">
+  <title>Meu diário — GeekMoments</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css?v=10">
+</head>
+<body data-page="diario">
+  <header class="topbar">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>Geek<span class="accent">Moments</span><small>SEU UNIVERSO, SUAS MEMÓRIAS</small></span>
+    </a>
+    <div class="top-actions"><span id="status" class="status">Verificando conexão...</span></div>
+  </header>
+  <nav class="main-nav" aria-label="Navegação principal">
+    <a href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span>Início</a>
+    <a href="./registrar.html"><span class="nav-icon" aria-hidden="true">＋</span>Registrar</a>
+    <a class="ativo" aria-current="page" href="./diario.html"><span class="nav-icon" aria-hidden="true">▦</span>Meu diário</a>
+    <a href="./colecoes.html"><span class="nav-icon" aria-hidden="true">▤</span>Coleções</a>
+    <a href="./perfil.html"><span class="nav-icon" aria-hidden="true">◉</span>Perfil</a>
+  </nav>
+
+  <main class="container">
+    <section>
+      <div class="titulo-secao">
+        <div>
+          <p class="eyebrow">SEUS MOMENTOS, DO SEU JEITO</p>
+          <h1>Meu diário</h1>
+          <p class="texto-ajuda">Todas as suas memórias em um só lugar.</p>
+        </div>
+        <a class="botao" href="./registrar.html">＋ Nova memória</a>
+      </div>
+      <div class="filtros">
+        <input id="busca" type="search" placeholder="Pesquisar memórias...">
+        <select id="filtro-categoria" aria-label="Filtrar por categoria">
+          <option value="">Todas as categorias</option>
+          <option>Animes e mangás</option>
+          <option>Games</option>
+          <option>Filmes e séries</option>
+          <option>Cosplay</option>
+          <option>Eventos</option>
+          <option>Colecionáveis</option>
+          <option>Outros</option>
+        </select>
+      </div>
+      <div id="lista-diario" class="lista-memorias">
+        <p class="vazio">Carregando memórias...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">GeekMoments <span>·</span> Seu diário de momentos geek</footer>
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+  <script src="./db.js"></script>
+  <script src="./nativos.js"></script>
+  <script src="./sync.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

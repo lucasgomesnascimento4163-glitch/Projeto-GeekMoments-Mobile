@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#191622" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon-192.png" />
+    <link rel="stylesheet" href="./style.css?v=10" />
+    <title>Coleções — GeekMoments</title>
+  </head>
+  <body data-page="colecoes">
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="./index.html"
+          ><span class="brand-mark">✦</span
+          ><span
+            >Geek<span class="accent">Moments</span
+            ><small>SEU UNIVERSO, SUAS MEMÓRIAS</small></span
+          ></a
+        >
+        <div class="top-actions">
+          <span id="status" class="status online">Online</span
+          ><button
+            class="icon-button"
+            id="btn-notificar"
+            title="Ativar notificações"
+          >
+            ♧
+          </button>
+        </div>
+      </header>
+      <nav class="main-nav">
+        <a href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span>Início</a>
+        <a href="./registrar.html"><span class="nav-icon" aria-hidden="true">＋</span>Registrar</a>
+        <a href="./diario.html"><span class="nav-icon" aria-hidden="true">▦</span>Meu diário</a>
+        <a class="ativo" aria-current="page" href="./colecoes.html"><span class="nav-icon" aria-hidden="true">▤</span>Coleções</a>
+        <a href="./perfil.html"><span class="nav-icon" aria-hidden="true">◉</span>Perfil</a>
+      </nav>
+      <main class="container">
+        <div class="page-heading split-heading">
+          <div>
+            <p class="eyebrow">ORGANIZE SUAS HISTÓRIAS</p>
+            <h1>Minhas <span class="gradient-text">coleções.</span></h1>
+            <p class="muted">Agrupe memórias por tema, franquia ou ocasião.</p>
+          </div>
+        </div>
+        <form id="form-colecao" class="panel inline-form">
+          <label
+            >Nome da coleção<input
+              name="nome"
+              placeholder="Ex.: Anime Friends 2026"
+              maxlength="70"
+              required /></label
+          ><label
+            >Descrição<input
+              name="descricao"
+              placeholder="Uma coleção especial..." /></label
+          ><button class="button primary" type="submit">
+            ＋ Criar coleção
+          </button>
+        </form>
+        <div id="collection-list" class="collection-grid"></div>
+      </main>
+      <footer class="footer">
+        GeekMoments · Programação para Dispositivos Móveis 2
+      </footer>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="./db.js"></script>
+    <script src="./nativos.js"></script>
+    <script src="./sync.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

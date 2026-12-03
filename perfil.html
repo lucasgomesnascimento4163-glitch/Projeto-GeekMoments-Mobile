@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#191622">
+  <title>Perfil — GeekMoments</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css?v=10">
+</head>
+<body data-page="perfil">
+  <header class="topbar">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>Geek<span class="accent">Moments</span><small>SEU UNIVERSO, SUAS MEMÓRIAS</small></span>
+    </a>
+    <div class="top-actions"><span id="status" class="status">Verificando conexão...</span></div>
+  </header>
+  <nav class="main-nav" aria-label="Navegação principal">
+    <a href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span>Início</a>
+    <a href="./registrar.html"><span class="nav-icon" aria-hidden="true">＋</span>Registrar</a>
+    <a href="./diario.html"><span class="nav-icon" aria-hidden="true">▦</span>Meu diário</a>
+    <a href="./colecoes.html"><span class="nav-icon" aria-hidden="true">▤</span>Coleções</a>
+    <a class="ativo" aria-current="page" href="./perfil.html"><span class="nav-icon" aria-hidden="true">◉</span>Perfil</a>
+  </nav>
+
+  <main class="container">
+    <section>
+      <p class="eyebrow">VISÃO GERAL</p>
+      <h1>Meu perfil</h1>
+      <p class="texto-ajuda">Acompanhe seus registros e configure os lembretes do diário.</p>
+      <div class="resumo-perfil">
+        <div><strong id="total-memorias">0</strong><span>Memórias registradas</span></div>
+        <div><strong id="total-categorias">0</strong><span>Categorias utilizadas</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Notificações</h2>
+      <p>Ative as notificações para receber um lembrete e guardar novos momentos geek.</p>
+      <button id="btn-notificar" class="botao">Ativar notificações</button>
+      <p id="estado-notificacao" class="texto-ajuda"></p>
+    </section>
+
+    <section>
+      <h2>Seus dados</h2>
+      <p>As memórias e fotografias são armazenadas localmente neste dispositivo.</p>
+      <button id="btn-exportar" class="botao-secundario">Exportar lista de memórias</button>
+    </section>
+  </main>
+
+  <footer class="footer">GeekMoments <span>·</span> Seu diário de momentos geek</footer>
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+  <script src="./db.js"></script>
+  <script src="./nativos.js"></script>
+  <script src="./sync.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

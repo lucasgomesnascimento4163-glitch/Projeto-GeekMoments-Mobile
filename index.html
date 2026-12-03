@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#191622">
+  <meta name="description" content="Guarde seus momentos favoritos do universo geek.">
+  <title>GeekMoments — Início</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css?v=10">
+</head>
+<body data-page="inicio">
+  <header class="topbar">
+    <a class="brand" href="./index.html">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>Geek<span class="accent">Moments</span><small>SEU UNIVERSO, SUAS MEMÓRIAS</small></span>
+    </a>
+    <div class="top-actions"><span id="status" class="status">Verificando conexão...</span></div>
+  </header>
+
+  <nav class="main-nav" aria-label="Navegação principal">
+    <a class="ativo" aria-current="page" href="./index.html"><span class="nav-icon" aria-hidden="true">⌂</span>Início</a>
+    <a href="./registrar.html"><span class="nav-icon" aria-hidden="true">＋</span>Registrar</a>
+    <a href="./diario.html"><span class="nav-icon" aria-hidden="true">▦</span>Meu diário</a>
+    <a href="./colecoes.html"><span class="nav-icon" aria-hidden="true">▤</span>Coleções</a>
+    <a href="./perfil.html"><span class="nav-icon" aria-hidden="true">◉</span>Perfil</a>
+  </nav>
+
+  <main class="container">
+    <section class="boas-vindas">
+      <p class="eyebrow">UM LUGAR PARA GUARDAR O QUE VOCÊ AMA</p>
+      <h2>Seu universo merece <span>ser lembrado.</span></h2>
+      <p>Registre fotos, pequenas histórias e lembranças de animes, jogos, mangás, eventos, cosplay e tudo que você curte.</p>
+      <div class="hero-actions">
+        <a class="botao" href="./registrar.html">＋ Registrar um momento</a>
+        <a class="hero-link" href="./diario.html">Explorar meu diário <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section>
+      <div class="titulo-secao">
+        <div>
+          <p class="eyebrow">DO SEU ARQUIVO PESSOAL</p>
+          <h2>Memórias recentes</h2>
+        </div>
+        <a class="section-link" href="./diario.html">Ver todas <span aria-hidden="true">→</span></a>
+      </div>
+      <div id="memorias-recentes" class="lista-memorias">
+        <p class="vazio">Carregando memórias...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">GeekMoments <span>·</span> Seu diário de momentos geek</footer>
+  <div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+
+  <script src="./db.js"></script>
+  <script src="./nativos.js"></script>
+  <script src="./sync.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
