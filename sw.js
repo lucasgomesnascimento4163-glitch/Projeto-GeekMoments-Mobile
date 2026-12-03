@@ -1,4 +1,4 @@
-const CACHE_NAME = "geekmoments-v11";
+const CACHE_NAME = "geekmoments-v12";
 const SHELL = [
   "./",
   "./index.html",
@@ -8,7 +8,7 @@ const SHELL = [
   "./perfil.html",
   "./offline.html",
   "./style.css",
-  "./style.css?v=10",
+  "./style.css?v=11",
   "./app.js",
   "./db.js",
   "./sync.js",
